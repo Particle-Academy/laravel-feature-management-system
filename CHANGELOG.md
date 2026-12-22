@@ -13,6 +13,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Patch the committed Guzzle dependency lock to 8.8.1 for GHSA-2g6w-c7gx-fxj8
+  (URI reparse host-check bypass), with its required promises 3.2.0 and PSR-7
+  3.7.0 children. Existing package constraints are unchanged.
+
 ### Changed
 
 - fancy-conformance range moved to ^0.64.0 (dev-only; was 0.62.0). Test-only; no runtime change, nothing to do.
