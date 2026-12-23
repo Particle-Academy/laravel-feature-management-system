@@ -15,6 +15,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Security
 
+- The lockfile moves laravel/framework to 13.49.0, nesbot/carbon to 3.16.1 and the
+  Symfony components to patched releases, closing the advisories published up to
+  December 2026. Development only: the version your app installs is yours. Nothing to do.
+
 - The lockfile moves league/commonmark to 2.11.1 (GHSA-3jp3-hwvj-8g9p): crafted
   Markdown could use up a site's memory. Development only; nothing to do.
 
