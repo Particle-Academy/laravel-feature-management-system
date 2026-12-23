@@ -15,6 +15,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Security
 
+- The lockfile moves league/commonmark to 2.11.1 (GHSA-3jp3-hwvj-8g9p): crafted
+  Markdown could use up a site's memory. Development only; nothing to do.
+
 - Patch the committed Guzzle dependency lock to 8.8.1 for GHSA-2g6w-c7gx-fxj8
   (URI reparse host-check bypass), with its required promises 3.2.0 and PSR-7
   3.7.0 children. Existing package constraints are unchanged.
