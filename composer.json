@@ -16,7 +16,7 @@
     },
     "require-dev": {
         "pestphp/pest": "^5.0",
-        "particle-academy/fancy-conformance": "^0.70.0"
+        "particle-academy/fancy-conformance": "^0.71.0"
     },
     "autoload": {
         "psr-4": {
