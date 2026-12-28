@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a5ae3dcaac8a7781ed004ba3385c99a0",
+    "content-hash": "c887ddb089fd45df3ed8e7d25bcba4fd",
     "packages": [
         {
             "name": "brick/math",
@@ -6619,16 +6619,16 @@
         },
         {
             "name": "particle-academy/fancy-conformance",
-            "version": "v0.71.0",
+            "version": "v0.72.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Particle-Academy/fancy-conformance.git",
-                "reference": "60c03913fc0e23b07c9ecb0c17d563ad5fa7563b"
+                "reference": "1b6b1dab15f2464792e94251052ed184af0e47b5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Particle-Academy/fancy-conformance/zipball/60c03913fc0e23b07c9ecb0c17d563ad5fa7563b",
-                "reference": "60c03913fc0e23b07c9ecb0c17d563ad5fa7563b",
+                "url": "https://api.github.com/repos/Particle-Academy/fancy-conformance/zipball/1b6b1dab15f2464792e94251052ed184af0e47b5",
+                "reference": "1b6b1dab15f2464792e94251052ed184af0e47b5",
                 "shasum": ""
             },
             "require": {
@@ -6670,8 +6670,8 @@
                 "issues": "https://github.com/Particle-Academy/fancy-conformance/issues",
                 "source": "https://github.com/Particle-Academy/fancy-conformance"
             },
-            "time": "2026-12-26T12:45:47+00:00",
-            "published-time": "2026-12-26T12:48:42+00:00"
+            "time": "2026-12-26T22:58:44+00:00",
+            "published-time": "2026-12-26T23:00:40+00:00"
         },
         {
             "name": "pestphp/pest",
